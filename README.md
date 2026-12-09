@@ -1,5 +1,5 @@
 # Pose Coach
-> Last automated login update: 2026-12-09 17:34:31
+> Last automated login update: 2026-12-09 22:15:41
 
 Pose Coach is a real-time pose replication and guidance tool built with OpenCV and MediaPipe. It compares a live webcam feed against a reference pose image, highlights body and hand joint differences, and shows coaching feedback to help the user match the target posture more accurately.
 
